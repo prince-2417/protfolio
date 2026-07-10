@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications & Insights — GEROZ Portfolio</title>
+    <meta name="description" content="Explore Geroz Alexander's blog. Read articles on dark mode interfaces, performance standard audits, responsive CSS variables, and branding guidelines.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="bg-[#000000] text-[#dddddd]">
+
+    <!-- Navbar Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 flex items-center h-16 md:h-24">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-10 w-full">
+            <div class="flex items-center justify-between h-full">
+
+                <!-- Logo -->
+                <a href="index.html#home" class="flex items-center gap-3 group" id="navLogo">
+                    <div class="text-3xl md:text-4xl font-black text-white animate-spin-slow group-hover:text-gray-400 transition-colors">
+                        ✱
+                    </div>
+                    <span class="text-xl md:text-2xl font-black tracking-widest text-white group-hover:text-gray-300 transition-colors font-sans-custom">
+                        GEROZ
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-10 font-sans-custom" id="desktopNav">
+                    <a href="index.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Home
+                    </a>
+                    <a href="about.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        About
+                    </a>
+                    <a href="services.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Services
+                    </a>
+                    <a href="projects.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Projects
+                    </a>
+                    <a href="blog.html" class="text-white hover:text-gray-400 text-sm font-medium tracking-wider uppercase transition">
+                        Blog
+                    </a>
+                    <a href="contact.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Contact me
+                    </a>
+                </nav>
+
+                <!-- Right Side Button -->
+                <div class="hidden lg:flex items-center gap-6 font-sans-custom">
+                    <a href="contact.html" class="uppercase text-white text-sm font-bold tracking-widest hover:text-gray-400 transition">
+                        Contact Me
+                    </a>
+                    <a href="contact.html" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-black shadow-lg hover:scale-110 duration-300 border border-white hover:bg-black hover:text-white">
+                        <i class="fas fa-arrow-right -rotate-45"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Button -->
+                <button id="menuBtn" class="lg:hidden text-2xl text-white hover:text-gray-400 transition" aria-label="Open Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Mobile Menu Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden fixed left-0 w-full bg-[#08080a] border-t border-gray-900 shadow-2xl z-40">
+            <div class="flex flex-col p-6 sm:p-8 space-y-5 font-sans-custom">
+                <a href="index.html" class="text-gray-400 hover:text-white text-lg font-medium">Home</a>
+                <a href="about.html" class="text-gray-400 hover:text-white text-lg font-medium">About</a>
+                <a href="services.html" class="text-gray-400 hover:text-white text-lg font-medium">Services</a>
+                <a href="projects.html" class="text-gray-400 hover:text-white text-lg font-medium">Projects</a>
+                <a href="about.html#experience" class="text-gray-400 hover:text-white text-lg font-medium">Resume</a>
+                <a href="blog.html" class="text-white hover:text-gray-400 text-lg font-medium">Blog</a>
+                <a href="contact.html" class="text-gray-400 hover:text-white text-lg font-medium">Contact</a>
+
+                <div class="flex gap-5 pt-4 text-gray-500">
+                    <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+
+                <a href="contact.html" class="inline-block text-center mt-4 bg-white text-black border border-white px-6 py-3 rounded-full font-bold hover:bg-black hover:text-white transition-all duration-300">
+                    Hire Me Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Hero Section -->
+    <section class="relative min-h-[60vh] flex items-center pt-24 overflow-hidden">
+        <div class="absolute inset-0 radial-glow-violet opacity-40"></div>
+        <div class="absolute top-20 right-10 w-96 h-96 radial-glow-coral opacity-20"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full relative z-10 py-16">
+            <div class="reveal">
+                <!-- Rotating Star Badge -->
+                <div class="flex items-center gap-3 sm:gap-4 mb-6">
+                    <span class="text-3xl sm:text-5xl text-white animate-spin-slow">✱</span>
+                    <span class="text-[10px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.25em] font-semibold text-white bg-white/10 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/20 font-sans-custom">
+                        Insights & Writings
+                    </span>
+                </div>
+
+                <!-- Titles -->
+                <h1 class="text-white font-extrabold leading-none text-4xl sm:text-6xl md:text-7xl lg:text-8xl mb-4 tracking-tight font-sans-custom">
+                    Publications
+                </h1>
+
+                <div class="relative mb-6">
+                    <h2 class="text-transparent bg-clip-text bg-gradient-to-r from-[#888888] via-[#dddddd] to-[#aaaaaa] text-4xl sm:text-6xl md:text-8xl lg:text-[100px] leading-none font-serif-custom italic font-light">
+                        Tech Insights & Ideas
+                    </h2>
+                    <!-- Creative Line Break -->
+                    <div class="flex justify-between items-center mt-4 opacity-30">
+                        <div class="h-[1.5px] bg-white w-[45%]"></div>
+                        <span class="text-white text-xs tracking-widest font-bold font-sans-custom">ARTICLES</span>
+                        <div class="h-[1.5px] bg-white w-[45%]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid Section -->
+    <section class="py-24 relative overflow-hidden" id="insights">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <!-- Category Filters -->
+            <div class="flex justify-center mb-16 reveal">
+                <div class="flex flex-wrap justify-center gap-3 font-sans-custom">
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-black text-xs font-bold bg-white shadow-md transition-all duration-300" data-filter="all">
+                        All Articles
+                    </button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-gray-500 hover:text-white text-xs font-bold transition-all duration-300" data-filter="design">
+                        Design
+                    </button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-gray-500 hover:text-white text-xs font-bold transition-all duration-300" data-filter="development">
+                        Development
+                    </button>
+                    <button class="filter-btn px-6 py-2.5 rounded-full text-gray-500 hover:text-white text-xs font-bold transition-all duration-300" data-filter="branding">
+                        Branding
+                    </button>
+                </div>
+            </div>
+
+            <!-- Blog Grid (3 cols on desktop) -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="blogGrid">
+
+                <!-- Article 1 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="design">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1541462608141-2f682d859cc9?auto=format&fit=crop&w=500&q=80"
+                            alt="UI Design trends article illustration" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>UI/UX DESIGN</span>
+                                <span>5 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                Modernizing Dark Mode Aesthetics in 2026
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                Discover the principles of high-contrast editorial typography paired with low-glow neutral color grids for premium interface aesthetics.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="development" style="transition-delay: 50ms;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80"
+                            alt="Code structure optimization" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>DEVELOPMENT</span>
+                                <span>8 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                Optimizing Layout Performance Standards
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                Why structured semantic HTML paired with custom CSS variables outperforms heavy libraries in page speed diagnostics and Lighthouse ratings.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="branding" style="transition-delay: 100ms;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=500&q=80"
+                            alt="Digital rebranding guidelines" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>BRANDING</span>
+                                <span>6 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                Core Values For Digital Rebranding
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                A checklist on structuring brand storytelling visual timelines to increase organic user engagement and convert visitors.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="development" style="transition-delay: 150ms;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=500&q=80"
+                            alt="CSS grid systems" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>DEVELOPMENT</span>
+                                <span>4 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                The Evolution of Responsive CSS Grids
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                Exploring structural upgrades in browser CSS layouts, modern fraction allocations, and building fluid layouts without media queries.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="design" style="transition-delay: 200ms;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80"
+                            alt="Minimalist design" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>UI/UX DESIGN</span>
+                                <span>7 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                Psychology of Minimalism in Interfaces
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                How strategic whitespace increases user reading comprehension, reduces fatigue, and focuses interaction on key conversion components.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="glowing-card rounded-2xl overflow-hidden group reveal flex flex-col justify-between h-full" data-category="design" style="transition-delay: 250ms;">
+                    <div class="relative overflow-hidden aspect-[16/10]">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=500&q=80"
+                            alt="Visual motions design" class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-8 flex flex-col justify-between flex-grow">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-gray-500 font-semibold font-sans-custom mb-3">
+                                <span>UI/UX DESIGN</span>
+                                <span>6 MIN READ</span>
+                            </div>
+                            <h4 class="text-white text-xl font-bold mb-4 group-hover:text-[#00e5ff] transition-colors font-sans-custom">
+                                Bespoke Animations: When to Use Motion
+                            </h4>
+                            <p class="text-gray-500 text-sm leading-relaxed mb-6 font-sans-custom">
+                                Guidelines on using micro-animations, trailing effects, and page-scroll reveals without compromising web performance budgets.
+                            </p>
+                        </div>
+                        <a href="contact.html" class="inline-flex items-center gap-2 text-white font-bold text-sm hover:text-[#00e5ff] transition-colors font-sans-custom mt-auto">
+                            Read Article <i class="fas fa-arrow-right text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals Container -->
+    <div id="contactModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-md w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="contactModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-white text-2xl font-bold mb-6 font-sans-custom">Hire Me For Projects</h3>
+            <form id="modalContactForm" class="space-y-5 font-sans-custom">
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Name</label>
+                    <input type="text" required placeholder="John Doe"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Email</label>
+                    <input type="email" required placeholder="name@domain.com"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Project Description</label>
+                    <textarea required rows="4" placeholder="Tell me about your project goals..."
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-[#00e5ff] text-black font-bold shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all duration-300">
+                    Send Request
+                </button>
+            </form>
+            <div id="modalContactSuccess" class="hidden text-center py-8">
+                <div class="w-16 h-16 rounded-full bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center text-3xl mx-auto mb-4">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2 font-sans-custom">Request Sent!</h3>
+                <p class="text-gray-400 text-sm">Geroz will contact you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="serviceModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-lg w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="serviceModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div id="serviceModalIcon" class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-[#00e5ff] text-3xl mb-6">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3 id="serviceModalTitle" class="text-white text-2xl font-bold mb-4 font-sans-custom">Service</h3>
+            <p id="serviceModalDesc" class="text-gray-400 text-base leading-relaxed font-sans-custom">Desc</p>
+        </div>
+    </div>
+
+    <div id="reviewModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-xl w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="reviewModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div class="flex gap-1 text-[#00e5ff] text-lg mb-6">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p id="reviewModalText" class="text-gray-300 text-lg md:text-xl leading-relaxed italic mb-8 font-sans-custom">"..."</p>
+            <div class="flex items-center gap-4 border-t border-gray-900 pt-6">
+                <img id="reviewModalImage" src="" alt="Client User" class="w-14 h-14 rounded-full object-cover grayscale">
+                <div>
+                    <h4 id="reviewModalName" class="text-white font-bold font-sans-custom text-base">Name</h4>
+                    <p id="reviewModalRole" class="text-xs text-gray-500 uppercase tracking-widest">Role</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="addReviewModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-md w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="addReviewModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-white text-2xl font-bold mb-6 font-sans-custom">Add Your Review</h3>
+            <form id="addReviewForm" class="space-y-5 font-sans-custom">
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Name</label>
+                    <input type="text" required placeholder="John Doe"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Position / Company</label>
+                    <input type="text" required placeholder="CEO, TechCorp"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Rating</label>
+                    <div class="flex gap-2 text-2xl text-gray-600 mb-2" id="addReviewStarRating">
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="1"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="2"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="3"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="4"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" id="addReviewRatingInput" required value="5">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Review</label>
+                    <textarea required rows="4" placeholder="Your experience..."
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-[#00e5ff] text-black font-bold shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all duration-300">
+                    Submit Review
+                </button>
+            </form>
+            <div id="addReviewSuccess" class="hidden text-center py-8">
+                <div class="w-16 h-16 rounded-full bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center text-3xl mx-auto mb-4">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2 font-sans-custom">Thank You!</h3>
+                <p class="text-gray-400 text-sm">Your review has been submitted successfully.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Component -->
+    <footer class="bg-[#040406] py-16 border-t border-gray-950 font-sans-custom">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+                <!-- Brand details -->
+                <div class="flex items-center gap-3">
+                    <div class="text-3xl text-white animate-spin-slow">✱</div>
+                    <span class="text-xl font-bold tracking-widest text-white">GEROZ</span>
+                </div>
+
+                <!-- Copyright information -->
+                <p class="text-xs text-gray-600 text-center md:text-left">
+                    &copy; 2026 GEROZ. All rights reserved. Created with passion for design & frontend performance.
+                </p>
+
+                <!-- Small Social Links -->
+                <div class="flex gap-6 text-gray-500">
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS scripts -->
+    <script src="js/index.js"></script>
+    <!-- Inline Filter script for blog categories -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const blogCards = document.querySelectorAll('#blogGrid .glowing-card');
+
+            filterButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    // Update active button state
+                    filterButtons.forEach(btn => {
+                        btn.classList.remove('text-black', 'bg-white', 'shadow-md');
+                        btn.classList.add('text-gray-500', 'hover:text-white');
+                    });
+                    button.classList.add('text-black', 'bg-white', 'shadow-md');
+                    button.classList.remove('text-gray-500', 'hover:text-white');
+
+                    const filterValue = button.getAttribute('data-filter');
+
+                    blogCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        
+                        if (filterValue === 'all' || category === filterValue) {
+                            card.style.display = 'flex';
+                            // Small delay for clean fade-in
+                            setTimeout(() => {
+                                card.classList.remove('opacity-0', 'scale-95');
+                                card.classList.add('opacity-100', 'scale-100', 'reveal-visible');
+                            }, 50);
+                        } else {
+                            card.classList.remove('opacity-100', 'scale-100');
+                            card.classList.add('opacity-0', 'scale-95');
+                            setTimeout(() => {
+                                card.style.display = 'none';
+                            }, 300); // match transition speed
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

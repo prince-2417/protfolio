@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact GEROZ — Creative Portfolio & Web Developer</title>
+    <meta name="description" content="Get in touch with Geroz Alexander. Inquire about frontend layouts, interface wireframing, e-commerce applications, and custom coding rates.">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="bg-[#000000] text-[#dddddd]">
+
+    <!-- Navbar Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 flex items-center h-16 md:h-24">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-10 w-full">
+            <div class="flex items-center justify-between h-full">
+
+                <!-- Logo -->
+                <a href="index.html#home" class="flex items-center gap-3 group" id="navLogo">
+                    <div class="text-3xl md:text-4xl font-black text-white animate-spin-slow group-hover:text-gray-400 transition-colors">
+                        ✱
+                    </div>
+                    <span class="text-xl md:text-2xl font-black tracking-widest text-white group-hover:text-gray-300 transition-colors font-sans-custom">
+                        GEROZ
+                    </span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-10 font-sans-custom" id="desktopNav">
+                    <a href="index.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Home
+                    </a>
+                    <a href="about.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        About
+                    </a>
+                    <a href="services.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Services
+                    </a>
+                    <a href="projects.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Projects
+                    </a>
+                    <a href="blog.html" class="text-gray-500 hover:text-white text-sm font-medium tracking-wider uppercase transition">
+                        Blog
+                    </a>
+                    <a href="contact.html" class="text-white hover:text-gray-400 text-sm font-medium tracking-wider uppercase transition">
+                        Contact me
+                    </a>
+                </nav>
+
+                <!-- Right Side Button -->
+                <div class="hidden lg:flex items-center gap-6 font-sans-custom">
+                    <a href="contact.html" class="uppercase text-white text-sm font-bold tracking-widest hover:text-gray-400 transition">
+                        Contact Me
+                    </a>
+                    <a href="contact.html" class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-black shadow-lg hover:scale-110 duration-300 border border-white hover:bg-black hover:text-white">
+                        <i class="fas fa-arrow-right -rotate-45"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Button -->
+                <button id="menuBtn" class="lg:hidden text-2xl text-white hover:text-gray-400 transition" aria-label="Open Navigation Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+            </div>
+        </div>
+
+        <!-- Mobile Menu Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden fixed left-0 w-full bg-[#08080a] border-t border-gray-900 shadow-2xl z-40">
+            <div class="flex flex-col p-6 sm:p-8 space-y-5 font-sans-custom">
+                <a href="index.html" class="text-gray-400 hover:text-white text-lg font-medium">Home</a>
+                <a href="about.html" class="text-gray-400 hover:text-white text-lg font-medium">About</a>
+                <a href="services.html" class="text-gray-400 hover:text-white text-lg font-medium">Services</a>
+                <a href="projects.html" class="text-gray-400 hover:text-white text-lg font-medium">Projects</a>
+                <a href="about.html#experience" class="text-gray-400 hover:text-white text-lg font-medium">Resume</a>
+                <a href="blog.html" class="text-gray-400 hover:text-white text-lg font-medium">Blog</a>
+                <a href="contact.html" class="text-white hover:text-gray-400 text-lg font-medium">Contact</a>
+
+                <div class="flex gap-5 pt-4 text-gray-500">
+                    <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="hover:text-white"><i class="fab fa-instagram"></i></a>
+                </div>
+
+                <a href="contact.html" class="inline-block text-center mt-4 bg-white text-black border border-white px-6 py-3 rounded-full font-bold hover:bg-black hover:text-white transition-all duration-300">
+                    Hire Me Now
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contact Hero Section -->
+    <section class="relative min-h-[60vh] flex items-center pt-24 overflow-hidden">
+        <div class="absolute inset-0 radial-glow-violet opacity-40"></div>
+        <div class="absolute top-20 right-10 w-96 h-96 radial-glow-coral opacity-20"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full relative z-10 py-16">
+            <div class="reveal">
+                <!-- Rotating Star Badge -->
+                <div class="flex items-center gap-3 sm:gap-4 mb-6">
+                    <span class="text-3xl sm:text-5xl text-white animate-spin-slow">✱</span>
+                    <span class="text-[10px] sm:text-xs uppercase tracking-[0.2em] sm:tracking-[0.25em] font-semibold text-white bg-white/10 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full border border-white/20 font-sans-custom">
+                        Get In Touch
+                    </span>
+                </div>
+
+                <!-- Titles -->
+                <h1 class="text-white font-extrabold leading-none text-4xl sm:text-6xl md:text-7xl lg:text-8xl mb-4 tracking-tight font-sans-custom">
+                    Start A
+                </h1>
+
+                <div class="relative mb-6">
+                    <h2 class="text-transparent bg-clip-text bg-gradient-to-r from-[#888888] via-[#dddddd] to-[#aaaaaa] text-4xl sm:text-6xl md:text-8xl lg:text-[100px] leading-none font-serif-custom italic font-light">
+                        Conversation
+                    </h2>
+                    <!-- Creative Line Break -->
+                    <div class="flex justify-between items-center mt-4 opacity-30">
+                        <div class="h-[1.5px] bg-white w-[45%]"></div>
+                        <span class="text-white text-xs tracking-widest font-bold font-sans-custom">CONNECT</span>
+                        <div class="h-[1.5px] bg-white w-[45%]"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Details & Form Grid Section -->
+    <section class="py-24 relative overflow-hidden" id="contactSection">
+        <div class="absolute left-[-200px] bottom-[-200px] w-[500px] h-[500px] radial-glow-violet opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid lg:grid-cols-12 gap-16 items-start">
+                
+                <!-- Left Connect Details (5 cols) -->
+                <div class="lg:col-span-5 reveal-left space-y-12">
+                    <div>
+                        <h3 class="text-white text-3xl font-black mb-6 font-sans-custom">Let's Create Together</h3>
+                        <p class="text-gray-500 text-base leading-relaxed font-sans-custom">
+                            Have an active interface mockup or development package inquiry? Use the form to reach out. I typically analyze scopes and provide estimates within one business day.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6 font-sans-custom">
+                        <!-- Detail 1 -->
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-white text-xl border border-white/10">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-500 uppercase tracking-widest">Email Address</h4>
+                                <a href="mailto:hello@gerozportfolio.com" class="text-white text-lg font-semibold hover:text-[#00e5ff] transition-colors">hello@gerozportfolio.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Detail 2 -->
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-white text-xl border border-white/10">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-500 uppercase tracking-widest">Phone Number</h4>
+                                <a href="tel:+15551234567" class="text-white text-lg font-semibold hover:text-[#00e5ff] transition-colors">+1 (555) 123-4567</a>
+                            </div>
+                        </div>
+
+                        <!-- Detail 3 -->
+                        <div class="flex items-center gap-6">
+                            <div class="w-14 h-14 rounded-full bg-white/5 flex items-center justify-center text-white text-xl border border-white/10">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xs text-gray-500 uppercase tracking-widest">Studio Location</h4>
+                                <p class="text-white text-lg font-semibold">New York City, NY, USA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Large Social icons block -->
+                    <div class="pt-6 border-t border-white/5">
+                        <h4 class="text-xs text-gray-500 uppercase tracking-widest font-semibold font-sans-custom mb-4">Follow My Works</h4>
+                        <div class="flex gap-4">
+                            <a href="#" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black hover:border-white hover:scale-115 transition-all duration-300">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black hover:border-white hover:scale-115 transition-all duration-300">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black hover:border-white hover:scale-115 transition-all duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-400 hover:bg-white hover:text-black hover:border-white hover:scale-115 transition-all duration-300">
+                                <i class="fab fa-x-twitter"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Form Input Box (7 cols) -->
+                <div class="lg:col-span-7 glowing-card p-8 sm:p-12 rounded-3xl reveal-right">
+                    
+                    <form id="contactForm" class="space-y-8 font-sans-custom">
+                        
+                        <!-- Name Input -->
+                        <div class="flex flex-col">
+                            <label for="name" class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Your Full Name</label>
+                            <input type="text" id="name" required placeholder="Geroz Alexander"
+                                class="floating-input py-3 text-white focus:border-white transition-colors placeholder:text-gray-800">
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="flex flex-col">
+                            <label for="email" class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Your Email Address</label>
+                            <input type="email" id="email" required placeholder="name@domain.com"
+                                class="floating-input py-3 text-white focus:border-white transition-colors placeholder:text-gray-800">
+                        </div>
+
+                        <!-- Subject Input -->
+                        <div class="flex flex-col">
+                            <label for="subject" class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Inquiry Type</label>
+                            <select id="subject" class="bg-black border-b-2 border-white/8 py-3 text-gray-400 focus:text-white focus:border-white focus:outline-none transition-colors">
+                                <option value="design">UI/UX Design Mockups</option>
+                                <option value="development">Frontend Development Package</option>
+                                <option value="branding">Digital Rebranding Package</option>
+                                <option value="general">General Collaboration / Saying Hi</option>
+                            </select>
+                        </div>
+
+                        <!-- Message Input -->
+                        <div class="flex flex-col">
+                            <label for="message" class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Project Specifications</label>
+                            <textarea id="message" rows="4" required placeholder="Outline page numbers, target timeline, or layout preferences..."
+                                class="floating-input py-3 text-white focus:border-white transition-colors placeholder:text-gray-800 resize-none"></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="w-full py-4 rounded-xl bg-white text-black font-bold shadow-lg hover:scale-[1.02] active:scale-[0.98] border border-white hover:bg-black hover:text-white transition-all duration-300">
+                            Send Inquiry <i class="fas fa-paper-plane ml-2 text-xs"></i>
+                        </button>
+                    </form>
+
+                    <!-- Success Feedback Block -->
+                    <div id="formSuccess" class="hidden text-center py-16 font-sans-custom">
+                        <div class="w-20 h-20 rounded-full bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center text-4xl mx-auto mb-6">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <h3 class="text-white text-2xl font-bold mb-3">Message Sent!</h3>
+                        <p class="text-gray-400 text-sm max-w-sm mx-auto leading-relaxed">
+                            Thank you for reaching out. Your project specifications have been submitted successfully. Geroz will review and respond within 24 hours.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Modals Container -->
+    <div id="contactModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-md w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="contactModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-white text-2xl font-bold mb-6 font-sans-custom">Hire Me For Projects</h3>
+            <form id="modalContactForm" class="space-y-5 font-sans-custom">
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Name</label>
+                    <input type="text" required placeholder="John Doe"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Email</label>
+                    <input type="email" required placeholder="name@domain.com"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Project Description</label>
+                    <textarea required rows="4" placeholder="Tell me about your project goals..."
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-[#00e5ff] text-black font-bold shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all duration-300">
+                    Send Request
+                </button>
+            </form>
+            <div id="modalContactSuccess" class="hidden text-center py-8">
+                <div class="w-16 h-16 rounded-full bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center text-3xl mx-auto mb-4">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2 font-sans-custom">Request Sent!</h3>
+                <p class="text-gray-400 text-sm">Geroz will contact you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="serviceModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-lg w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="serviceModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div id="serviceModalIcon" class="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-[#00e5ff] text-3xl mb-6">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3 id="serviceModalTitle" class="text-white text-2xl font-bold mb-4 font-sans-custom">Service</h3>
+            <p id="serviceModalDesc" class="text-gray-400 text-base leading-relaxed font-sans-custom">Desc</p>
+        </div>
+    </div>
+
+    <div id="reviewModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-xl w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="reviewModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <div class="flex gap-1 text-[#00e5ff] text-lg mb-6">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                    class="fas fa-star"></i><i class="fas fa-star"></i>
+            </div>
+            <p id="reviewModalText" class="text-gray-300 text-lg md:text-xl leading-relaxed italic mb-8 font-sans-custom">"..."</p>
+            <div class="flex items-center gap-4 border-t border-gray-900 pt-6">
+                <img id="reviewModalImage" src="" alt="Client User" class="w-14 h-14 rounded-full object-cover grayscale">
+                <div>
+                    <h4 id="reviewModalName" class="text-white font-bold font-sans-custom text-base">Name</h4>
+                    <p id="reviewModalRole" class="text-xs text-gray-500 uppercase tracking-widest">Role</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="addReviewModal" class="fixed inset-0 z-[100] hidden items-center justify-center px-4">
+        <div class="absolute inset-0 bg-black/80 backdrop-blur-sm" onclick="closeModals()"></div>
+        <div class="bg-[#0c0c0e] border border-gray-800 rounded-3xl p-8 max-w-md w-full relative z-10 transform scale-95 opacity-0 transition-all duration-300"
+            id="addReviewModalContent">
+            <button onclick="closeModals()" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-white text-2xl font-bold mb-6 font-sans-custom">Add Your Review</h3>
+            <form id="addReviewForm" class="space-y-5 font-sans-custom">
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Name</label>
+                    <input type="text" required placeholder="John Doe"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Position / Company</label>
+                    <input type="text" required placeholder="CEO, TechCorp"
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Rating</label>
+                    <div class="flex gap-2 text-2xl text-gray-600 mb-2" id="addReviewStarRating">
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="1"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="2"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="3"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="4"></i>
+                        <i class="fas fa-star cursor-pointer hover:text-[#00e5ff] transition-colors" data-rating="5"></i>
+                    </div>
+                    <input type="hidden" id="addReviewRatingInput" required value="5">
+                </div>
+                <div class="flex flex-col">
+                    <label class="text-xs text-gray-400 uppercase tracking-widest font-bold mb-2">Review</label>
+                    <textarea required rows="4" placeholder="Your experience..."
+                        class="bg-black border border-gray-800 rounded-xl px-4 py-3 text-white focus:border-[#00e5ff] focus:outline-none transition-colors resize-none"></textarea>
+                </div>
+                <button type="submit" class="w-full py-4 rounded-xl bg-[#00e5ff] text-black font-bold shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all duration-300">
+                    Submit Review
+                </button>
+            </form>
+            <div id="addReviewSuccess" class="hidden text-center py-8">
+                <div class="w-16 h-16 rounded-full bg-[#00e5ff]/20 text-[#00e5ff] flex items-center justify-center text-3xl mx-auto mb-4">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h3 class="text-white text-xl font-bold mb-2 font-sans-custom">Thank You!</h3>
+                <p class="text-gray-400 text-sm">Your review has been submitted successfully.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Component -->
+    <footer class="bg-[#040406] py-16 border-t border-gray-950 font-sans-custom">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+                <!-- Brand details -->
+                <div class="flex items-center gap-3">
+                    <div class="text-3xl text-white animate-spin-slow">✱</div>
+                    <span class="text-xl font-bold tracking-widest text-white">GEROZ</span>
+                </div>
+
+                <!-- Copyright information -->
+                <p class="text-xs text-gray-600 text-center md:text-left">
+                    &copy; 2026 GEROZ. All rights reserved. Created with passion for design & frontend performance.
+                </p>
+
+                <!-- Small Social Links -->
+                <div class="flex gap-6 text-gray-500">
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-x-twitter"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="hover:text-white transition-colors"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive JS scripts -->
+    <script src="js/index.js"></script>
+    <!-- Contact form success response script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contactForm');
+            const successBlock = document.getElementById('formSuccess');
+
+            if (form && successBlock) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    // Fade out form
+                    form.classList.add('transition-opacity', 'duration-300', 'opacity-0');
+                    
+                    setTimeout(() => {
+                        form.classList.add('hidden');
+                        successBlock.classList.remove('hidden');
+                        // Fade in success block
+                        successBlock.classList.add('transition-opacity', 'duration-500', 'opacity-0');
+                        setTimeout(() => {
+                            successBlock.classList.remove('opacity-0');
+                            successBlock.classList.add('opacity-100');
+                        }, 50);
+                    }, 300);
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
